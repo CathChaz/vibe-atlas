@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: #0f0f14;
+  color: white;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.15);
+}
+
+.container {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 2.8rem;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  opacity: 0.7;
+  margin-bottom: 30px;
+}
+
+.mood-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: #2a2a35;
+  color: white;
+}
+
+button.active {
+  background: white;
+  color: black;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.error {
+  text-align: center;
+  color: red;
+}
+
+.skeleton {
+  height: 200px;
+  background: #2a2a35;
+  border-radius: 12px;
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0.4;
+  }
+}
